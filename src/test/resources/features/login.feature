@@ -5,7 +5,6 @@ Característica: Login
   Quiero, tener una opción para iniciar sesión
   Para ver todos los items
 
-  @test
   Escenario: Iniciar sesión
     Dado que me encuentro en la página de login de Saucedemo
     Cuando inicio sesión con las credenciales usuario: "standard_user" y contraseña: "secret_sauce"
